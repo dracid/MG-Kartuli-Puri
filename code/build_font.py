@@ -44,6 +44,7 @@ LICENSE = ("Licensed under Creative Commons Attribution-NonCommercial-NoDerivati
            "Commercial use needs the author's permission. See LICENSE.md.")
 LICENSE_URL = "https://creativecommons.org/licenses/by-nc-nd/4.0/"
 URL = "https://github.com/dracid/MG-Kartuli-Puri"      # the project's page; written into the font
+PAGE = "https://dracid.github.io/MG-Kartuli-Puri/"    # where docs/ is served: the explorer page
 UPM = 1000          # the design grid: every measure in this file is in these units
 FINE = 4            # the font file is written on a grid this many times finer (4000 units per em):
                     # on the 1000 grid, rounding bends the small curls at every joint of their curves

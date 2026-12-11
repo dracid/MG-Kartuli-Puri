@@ -179,8 +179,9 @@ def save(name, w, h, body, title, px=2200):
 
 # ---------------------------------------------------------------- 1. the sign
 
-def sign(T):
-    """The bakery sign redrawn flat: same layout, ornaments and proportions, in three clay tones."""
+def sign_art(T):
+    """The bakery sign redrawn flat: same layout, ornaments and proportions, in three clay tones.
+    -> width, height, SVG body."""
     wall, clay, dark, light, pale, deep = "#4a3a33", "#a4604a", "#6f3a2d", "#c58a68", "#dcae8c", "#8c4d3b"
     cream, shade = "#f1e7d3", "#5a2e24"
     cap = 500
@@ -239,7 +240,29 @@ def sign(T):
     base = y1 - 58
     b.append(T.set(text, cx + 9, base + 11, cap, shade, name="lettering-shadow"))
     b.append(T.set(text, cx, base, cap, cream, name="lettering"))
-    save("01_sign_recreated", W, H, "".join(b), "ქართული პური – the bakery sign redrawn")
+    return W, H, "".join(b)
+
+
+def sign(T):
+    W, H, body = sign_art(T)
+    save("01_sign_recreated", W, H, body, "ქართული პური – the bakery sign redrawn")
+
+
+def card(T):
+    """The picture that social media show for a link to the explorer page (1200 x 630): the redrawn sign
+    with the alphabet under it. Written to ../docs/preview.png only."""
+    W, H, wall, cream = 1200, 630, "#4a3a33", "#f1e7d3"
+    sw, sh, body = sign_art(T)
+    w = 1130
+    h = w * sh / sw
+    b = [f'<rect width="{W}" height="{H}" fill="{wall}"/>',
+         f'<svg x="{(W - w) / 2}" y="22" width="{w}" height="{h:.1f}" viewBox="0 0 {sw:.0f} {sh:.0f}">{body}</svg>']
+    row = "აბგდევზთიკლმნოპჟრსტუფქღყშჩცძწჭხჯჰ"
+    cap = fit(T, row, 100, 1090, 14)
+    b.append(T.set(row, W / 2, (22 + h + H + cap) / 2 - 6, cap, cream, tracking=14))      # centred in the room under the sign
+    out = ROOT.parent / "docs" / "preview.png"
+    cairosvg.svg2png(bytestring=svg(W, H, "".join(b), "MG Kartuli Puri").encode(), write_to=str(out), output_width=W)
+    print("docs/preview.png")
 
 
 # ---------------------------------------------------------------- 2. wine label
@@ -425,3 +448,4 @@ if __name__ == "__main__":
     rustaveli(T)
     white_wine(T)
     specimen(T)
+    card(T)

@@ -322,6 +322,16 @@ README should have very basic information. Very detailed explanation should be e
 - `fonts/` instead of `dist/` for the font was my choice of name, so that the folder says what is
   in it.
 
+## 12. A picture for links to the page (11 Dec)
+
+Giorgi: "Success! I will post this on my Facebook. Five years in the making!"
+
+The explorer page had no preview picture, so a link to it would have appeared as a bare title.
+`make_posters.py` now also writes `docs/preview.png` (1200 x 630: the redrawn sign with the alphabet
+under it), and the page names it in its Open Graph tags together with a title and a description.
+
+![preview picture](history/16_link_preview.png)
+
 ## Open points
 
 - Tried by Giorgi in a design application on 11 Dec ("looks beautiful"). Before that everything was

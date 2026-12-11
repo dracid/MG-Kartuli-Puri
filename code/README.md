@@ -67,7 +67,7 @@ Then:
 
     .venv/bin/python build_font.py     # -> ../fonts/MGKartuliPuri-Regular.ttf, dist/review_data.json
     .venv/bin/python make_explorer.py  # -> ../docs/index.html (the public page to try the font)
-    .venv/bin/python make_posters.py   # -> ../posters/*.svg and .png (specimen and artwork)
+    .venv/bin/python make_posters.py   # -> ../posters/*.svg and .png (specimen and artwork), ../docs/preview.png
     .venv/bin/python make_proof.py     # -> dist/proof.png, dist/spacing_compare.png
     .venv/bin/python make_review.py    # -> dist/review/index.html (page for choosing letter versions)
 
@@ -78,7 +78,7 @@ Where things go:
 | Folder | Contents |
 |---|---|
 | `../fonts/` | The finished font. |
-| `../docs/` | The explorer page with a copy of the font. GitHub Pages serves this folder. |
+| `../docs/` | The explorer page, a copy of the font, and `preview.png`, the picture social media show for a link to the page. GitHub Pages serves this folder. |
 | `../posters/` | The specimen sheet and the artwork. |
 | `dist/` | Working output: outline data for the pages, proofs, the review page. |
 
