@@ -1,0 +1,173 @@
+[
+ {"char": "ა", "variants": [
+   {"note": "alphabet row", "ids": ["path1187", "path1185"], "baseline": 162.61},
+   {"note": "sign word", "ids": ["path362", "path358"], "baseline": 120.64}
+ ]},
+ {"char": "ბ", "variants": [
+   {"note": "alphabet row", "ids": ["path171", "path169"], "baseline": 162.61},
+   {"note": "descending loop", "ids": ["path203", "path205", "path201"], "baseline": 201.2}
+ ]},
+ {"char": "გ", "variants": [
+   {"note": "alphabet row", "ids": ["path211", "path481-5-7", "path224", "path215"], "baseline": 162.61}
+ ]},
+ {"char": "დ", "variants": [
+   {"note": "alphabet row", "ids": ["path259", "path269"], "baseline": 162.61}
+ ]},
+ {"char": "ე", "variants": [
+   {"note": "alphabet row", "ids": ["path353", "path357"], "baseline": 162.61}
+ ]},
+ {"char": "ვ", "variants": [
+   {"note": "alphabet row", "ids": ["path376", "path405-9-4"], "baseline": 162.61},
+   {"note": "bar", "ids": ["path463", "rect467"], "baseline": 201.2},
+   {"note": "spiral", "ids": ["path486", "path461", "path459"], "baseline": 201.2},
+   {"note": "notch", "ids": ["path397", "path395", "rect405"], "baseline": 201.2}
+ ]},
+ {"char": "ზ", "variants": [
+   {"note": "alphabet row", "ids": ["path413", "path1157", "path422", "path1166"], "baseline": 162.61},
+   {"note": "spiral A", "ids": ["path646", "path648", "path650", "path654"], "baseline": 201.2},
+   {"note": "spiral B", "ids": ["path1160", "path1154", "path1152", "path654-7"], "baseline": 201.2},
+   {"note": "spiral C", "ids": ["path417", "path423", "path425"], "baseline": 201.2}
+ ]},
+ {"char": "თ", "variants": [
+   {"note": "alphabet row", "ids": ["path351"], "baseline": 162.61},
+   {"note": "sign word", "ids": ["path346"], "baseline": 120.64}
+ ]},
+ {"char": "ი", "variants": [
+   {"note": "alphabet row", "ids": ["path1224"], "baseline": 162.61},
+   {"note": "sign word 1", "ids": ["path173"], "baseline": 120.64},
+   {"note": "sign word 2", "ids": ["path348"], "baseline": 120.64}
+ ]},
+ {"char": "კ", "variants": [
+   {"note": "alphabet row", "ids": ["path429", "rect433", "path431"], "baseline": 162.61}
+ ]},
+ {"char": "ლ", "variants": [
+   {"note": "alphabet row", "ids": ["path1222"], "baseline": 162.61},
+   {"note": "sign word", "ids": ["path364"], "baseline": 120.64}
+ ]},
+ {"char": "მ", "variants": [
+   {"note": "alphabet row", "ids": ["path437", "path441"], "baseline": 162.61}
+ ]},
+ {"char": "ნ", "variants": [
+   {"note": "alphabet row", "ids": ["path447", "path449"], "baseline": 162.61}
+ ]},
+ {"char": "ო", "variants": [
+   {"note": "alphabet row", "ids": ["path56-9-0"], "baseline": 162.61}
+ ]},
+ {"char": "პ", "variants": [
+   {"note": "alphabet row", "ids": ["path1251", "path1249", "path1247"], "baseline": 162.61},
+   {"note": "sign word", "ids": ["path998", "path356", "path344"], "baseline": 120.64}
+ ]},
+ {"char": "ჟ", "variants": [
+   {"note": "alphabet row", "ids": ["path498", "path490", "path1232", "path492", "path1236"], "baseline": 162.61},
+   {"note": "alt A", "ids": ["path1213", "path1209", "path1211"], "baseline": 201.2},
+   {"note": "alt B", "ids": ["path514", "path506", "path508"], "baseline": 201.2}
+ ]},
+ {"char": "რ", "variants": [
+   {"note": "checked ✓", "ids": ["path133-6-2", "path1169"], "baseline": 120.64},
+   {"note": "alphabet row", "ids": ["path133-6-5", "path56-9"], "baseline": 162.61},
+   {"note": "trial 1", "ids": ["path1163", "path1165"], "baseline": 120.64},
+   {"note": "trial 2", "ids": ["path1159", "path1161"], "baseline": 120.64},
+   {"note": "sign word 1", "ids": ["path175", "path177"], "baseline": 120.64},
+   {"note": "sign word 2", "ids": ["path62", "path350"], "baseline": 120.64}
+ ]},
+ {"char": "ს", "variants": [
+   {"note": "alphabet row", "ids": ["path516", "path518", "path481-5-1"], "baseline": 162.61}
+ ]},
+ {"char": "ტ", "variants": [
+   {"note": "alphabet row", "ids": ["path520", "path524"], "baseline": 162.61}
+ ]},
+ {"char": "უ", "variants": [
+   {"note": "alphabet row", "ids": ["path1259"], "baseline": 162.61},
+   {"note": "sign word 1", "ids": ["path354"], "baseline": 120.64},
+   {"note": "sign word 2", "ids": ["path352"], "baseline": 120.64}
+ ]},
+ {"char": "ფ", "variants": [
+   {"note": "alphabet row", "ids": ["path538", "rect433-6"], "baseline": 162.61},
+   {"note": "alt A", "ids": ["path432", "path405-9"], "baseline": 201.2},
+   {"note": "alt B", "ids": ["path538-6", "path481-5-3"], "baseline": 201.2},
+   {"note": "alt C", "ids": ["path526", "path528", "path532"], "baseline": 201.2}
+ ]},
+ {"char": "ქ", "variants": [
+   {"note": "alphabet row", "ids": ["path1179", "path1181"], "baseline": 162.61},
+   {"note": "sign word", "ids": ["path360", "path366"], "baseline": 120.64}
+ ]},
+ {"char": "ღ", "variants": [
+   {"note": "alphabet row", "ids": ["path568", "path570"], "baseline": 162.61}
+ ]},
+ {"char": "ყ", "variants": [
+   {"note": "alphabet row", "ids": ["path574", "path578", "path576"], "baseline": 162.61}
+ ]},
+ {"char": "შ", "variants": [
+   {"note": "alphabet row", "ids": ["path421", "path412", "path419", "path415"], "baseline": 162.61},
+   {"note": "alt A", "ids": ["path300", "path296", "path298", "path294"], "baseline": 201.2},
+   {"note": "alt B", "ids": ["path668", "path672", "path441-3"], "baseline": 201.2},
+   {"note": "alt C", "ids": ["path684", "path678", "path680"], "baseline": 201.2}
+ ]},
+ {"char": "ჩ", "variants": [
+   {"note": "alphabet row", "ids": ["path467", "path465", "path469"], "baseline": 162.61},
+   {"note": "alt A", "ids": ["path690", "path692", "path694", "path1040-5"], "baseline": 201.2},
+   {"note": "alt B", "ids": ["path536", "path539", "path541"], "baseline": 201.2},
+   {"note": "alt C", "ids": ["path499", "path501", "path503"], "baseline": 201.2},
+   {"note": "alt D", "ids": ["path1179-3-6", "path359", "path361", "path363"], "baseline": 239.5},
+   {"note": "alt E", "ids": ["path440", "path442", "path422-1", "path444"], "baseline": 239.5},
+   {"note": "alt F", "ids": ["path521", "path523", "path525"], "baseline": 239.5}
+ ]},
+ {"char": "ც", "variants": [
+   {"note": "alphabet row", "ids": ["path355", "path365", "path369", "path367"], "baseline": 162.61},
+   {"note": "alt A", "ids": ["path299", "path375", "rect301", "path481"], "baseline": 201.2},
+   {"note": "alt B", "ids": ["path414", "path418", "rect416", "path420"], "baseline": 201.2},
+   {"note": "alt C", "ids": ["path726", "path730", "rect728", "path732"], "baseline": 201.2}
+ ]},
+ {"char": "ძ", "variants": [
+   {"note": "alphabet row", "ids": ["path384", "path386"], "baseline": 162.61}
+ ]},
+ {"char": "წ", "variants": [
+   {"note": "alphabet row", "ids": ["path396", "path399", "path402", "path404"], "baseline": 162.61},
+   {"note": "alt A", "ids": ["path383", "path381", "path403", "path405"], "baseline": 201.2},
+   {"note": "alt B", "ids": ["path392", "path394", "path398"], "baseline": 201.2}
+ ]},
+ {"char": "ჭ", "variants": [
+   {"note": "alphabet row", "ids": ["path400", "rect451", "path458", "path401", "rect447", "rect449", "path426"], "baseline": 162.61}
+ ]},
+ {"char": "ხ", "variants": [
+   {"note": "alphabet row", "ids": ["path460", "path462", "path1179-3-4"], "baseline": 162.61}
+ ]},
+ {"char": "ჯ", "variants": [
+   {"note": "alphabet row", "ids": ["path513", "path515", "path517"], "baseline": 162.61},
+   {"note": "descender", "ids": ["path483", "path485", "path487"], "baseline": 201.2}
+ ]},
+ {"char": "ჰ", "variants": [
+   {"note": "alphabet row", "ids": ["path533", "path531", "path529", "path542"], "baseline": 162.61}
+ ]},
+ {"char": "0", "variants": [
+   {"note": "drawn", "ids": ["path215-18"], "baseline": 162.61}
+ ]},
+ {"char": "1", "variants": [
+   {"note": "drawn", "ids": ["path419-1", "path382", "path377"], "baseline": 162.61}
+ ]},
+ {"char": "2", "variants": [
+   {"note": "drawn", "ids": ["path473", "path479", "path443"], "baseline": 162.61}
+ ]},
+ {"char": "3", "variants": [
+   {"note": "drawn", "ids": ["path463-5", "rect467-3"], "baseline": 162.61}
+ ]},
+ {"char": "4", "variants": [
+   {"note": "drawn", "ids": ["path406", "path1185-8"], "baseline": 162.61}
+ ]},
+ {"char": "5", "variants": [
+   {"note": "drawn", "ids": ["path416", "path408"], "baseline": 162.61}
+ ]},
+ {"char": "6", "variants": [
+   {"note": "drawn", "ids": ["path447-1"], "baseline": 162.61}
+ ]},
+ {"char": "7", "variants": [
+   {"note": "drawn", "ids": ["path448", "path445", "path450"], "baseline": 162.61}
+ ]},
+ {"char": "8", "variants": [
+   {"note": "drawn", "ids": ["path602", "path606"], "baseline": 162.61},
+   {"note": "alt", "ids": ["path215-1", "path491"], "baseline": 201.2}
+ ]},
+ {"char": "9", "variants": [
+   {"note": "drawn", "ids": ["path447-7", "path449-8"], "baseline": 162.61}
+ ]}
+]
