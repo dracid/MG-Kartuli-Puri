@@ -263,7 +263,7 @@ position and thickness were missing and are set now.
 Giorgi installed 0.200 and tried it in a design application: "Looks beautiful! I think it's time to
 publish." Decisions, all his:
 
-- **Where:** a public GitHub repository with everything in it: the font, the drawing, the scripts,
+- **Where:** a public GitHub repository, <https://github.com/dracid/MG-Kartuli-Puri>, with everything in it: the font, the drawing, the scripts,
   the artwork and this journal.
 - **License:** first a personal-use license written for the project; after talking it through,
   Giorgi chose the standard **CC BY-NC-ND 4.0** instead ("free for personal and educational use, but

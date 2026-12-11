@@ -17,8 +17,9 @@ The same sign redrawn as vector art, with the lettering set in the font:
 
 ## Try it
 
-`docs/index.html` is a page where you can type your own text, switch between the drawn versions of
-each letter and look at every glyph. It needs nothing but a browser.
+**[Open the font explorer](https://dracid.github.io/MG-Kartuli-Puri/)**: type your own text, switch between the drawn versions of
+each letter and look at every glyph. The same page is in this repository as `docs/index.html` and
+needs nothing but a browser.
 
 ## What is in the font
 
@@ -33,7 +34,7 @@ each letter and look at every glyph. It needs nothing but a browser.
 
 ## Download and install
 
-Take `dist/MGKartuliPuri-Regular.ttf` and install it the usual way for your system (on Linux: copy it
+Take [`dist/MGKartuliPuri-Regular.ttf`](https://github.com/dracid/MG-Kartuli-Puri/raw/main/dist/MGKartuliPuri-Regular.ttf) and install it the usual way for your system (on Linux: copy it
 to `~/.local/share/fonts/` and run `fc-cache -f`).
 
 ## Made with it

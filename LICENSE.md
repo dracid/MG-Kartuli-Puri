@@ -22,7 +22,8 @@ This summary does not replace the license.
 
 - **You may** use the font and share unchanged copies of it, for non-commercial purposes.
 - **Credit:** when you pass the font on, name it and its author and link to the license, for
-  example: "MG Kartuli Puri by Giorgi Maghlakelidze, CC BY-NC-ND 4.0".
+  example: "MG Kartuli Puri by Giorgi Maghlakelidze, CC BY-NC-ND 4.0",
+  with a link to <https://github.com/dracid/MG-Kartuli-Puri>.
 - **You may** change the font for your own use, but you may not pass changed versions on.
 - **You may not** use it for commercial purposes without the author's permission.
 
@@ -35,8 +36,8 @@ These are granted on top of the license above.
 2. **Education.** Use in teaching, study and research is welcome, including at schools and
    universities that charge fees, as long as what is made with the font is not sold.
 3. **Commercial use on request.** If you would like to use the font commercially, ask. The author
-   grants commercial licenses case by case. To ask, open an issue in the GitHub repository this file
-   came from, or contact the author through their GitHub profile.
+   grants commercial licenses case by case. To ask, open an issue at
+   <https://github.com/dracid/MG-Kartuli-Puri/issues> or contact the author through their GitHub profile.
 
 ## What the author regards as commercial use
 
@@ -48,7 +49,7 @@ signage, advertising, products for sale, and work done for a paying client.
 The photograph of the sign (`inspiration_ქართული პური.png`, its copy in `history/`, and the copies
 embedded in the Inkscape drawing) was not taken by the author of the font and is not covered by this
 license. Its author is not known. If it is yours and you would like it credited or removed, please
-open an issue in the repository and it will be done.
+open an issue at <https://github.com/dracid/MG-Kartuli-Puri/issues> and it will be done.
 
 ## Acknowledgement
 
