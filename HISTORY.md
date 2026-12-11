@@ -295,6 +295,10 @@ the specimen sheet and the other artwork.
 
 ---
 
+**Online.** Pushed to GitHub on 11 December 2026. Giorgi switched on GitHub Pages for the `docs/`
+folder, and the explorer page is live at <https://dracid.github.io/MG-Kartuli-Puri/>: checked there
+that it sets text, lists the alternates and serves the font for download.
+
 ## Open points
 
 - Tried by Giorgi in a design application on 11 Dec ("looks beautiful"). Before that everything was
