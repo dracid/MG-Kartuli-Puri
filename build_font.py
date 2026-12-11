@@ -762,7 +762,7 @@ def build():
 
     # 6. data for the review page
     def svg_d(sk):
-        pen = SVGPathPen(None, ntos=lambda v: str(r(v)))
+        pen = SVGPathPen(None, ntos=lambda v: f"{round(v * FINE) / FINE:g}")    # the precision of the font file
         sk.draw(pen)
         return pen.getCommands()
 

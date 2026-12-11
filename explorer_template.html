@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MG Kartuli Puri – a Georgian display font</title>
+<meta name="description" content="Try MG Kartuli Puri, a decorative Georgian display font drawn after an old bakery sign. Type your own text, switch between the drawn versions of each letter and see every glyph.">
+<style>
+/* Layout: a short introduction, then a sticky strip that sets the typed text, then the glyphs to explore. */
+:root {
+  --bg: #f3ead6;            /* the cream of the sign's lettering */
+  --panel: #fbf6ea;
+  --ink: #2f211d;
+  --muted: #6f5c52;
+  --line: #dccdb2;
+  --accent: #a8452f;        /* fired clay */
+  --accent-soft: #f1d9cc;
+  --guide: #d8c8ac;
+  --body: system-ui, -apple-system, "Segoe UI", "Noto Sans", "Noto Sans Georgian", sans-serif;
+  --mono: ui-monospace, "SFMono-Regular", "Cascadia Mono", "DejaVu Sans Mono", monospace;
+  --stage-bg: #fbf6ea;
+  --stage-ink: #2f211d;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #1b1513; --panel: #251d1a; --ink: #f1e7d3; --muted: #b5a393; --line: #43352f;
+    --accent: #e08a6c; --accent-soft: #43261d; --guide: #4a3b34;
+    --stage-bg: #251d1a; --stage-ink: #f1e7d3;
+  }
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 16px/1.55 var(--body); }
+a { color: var(--accent); }
+main { max-width: 1120px; margin: 0 auto; padding: 36px 20px 72px; display: flex; flex-direction: column; gap: 44px; }
+h1 { font: 700 34px/1.15 var(--body); margin: 0; letter-spacing: -0.01em; text-wrap: balance; }
+h2 { font: 700 21px/1.2 var(--body); margin: 0; text-wrap: balance; }
+p { margin: 0; max-width: 66ch; }
+
+.intro { max-width: 1120px; margin: 0 auto; padding: 40px 20px 24px; display: flex; flex-direction: column; gap: 14px; }
+.intro .lede { font-size: 18px; }
+.facts { display: flex; flex-wrap: wrap; gap: 6px 22px; color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+.facts b { color: var(--ink); font-weight: 600; }
+.actions { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin-top: 4px; }
+.primary { display: inline-block; background: var(--accent); color: var(--panel); border-radius: 6px; padding: 10px 18px; font-weight: 600; text-decoration: none; }
+.primary:hover { filter: brightness(1.08); }
+.actions .terms { font-size: 14px; color: var(--muted); }
+
+.specimen { position: sticky; top: 0; z-index: 5; background: var(--stage-bg); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.specimen-in { max-width: 1120px; margin: 0 auto; padding: 16px 20px 12px; display: flex; flex-direction: column; gap: 10px; }
+.stage { overflow-x: auto; min-height: 60px; }
+.stage svg { display: block; fill: var(--stage-ink); }
+.controls { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; font-size: 13px; color: var(--muted); background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; }
+.controls label { display: flex; align-items: center; gap: 8px; }
+.controls input[type="text"] { font: 400 16px var(--body); color: var(--ink); background: var(--bg); border: 1px solid var(--line); border-radius: 5px; padding: 7px 10px; width: min(360px, 72vw); }
+.controls input[type="range"] { accent-color: var(--accent); width: 120px; }
+.controls input[type="checkbox"] { accent-color: var(--accent); width: 16px; height: 16px; margin: 0; }
+.swatches { display: flex; gap: 6px; align-items: center; }
+.swatch { width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--line); padding: 0; position: relative; overflow: hidden; }
+.swatch::after { content: ""; position: absolute; inset: 7px; border-radius: 50%; background: var(--dot); }
+.swatch[aria-pressed="true"] { border-color: var(--accent); box-shadow: 0 0 0 2px var(--accent-soft); }
+.samples { display: flex; gap: 6px; flex-basis: 100%; overflow-x: auto; padding-bottom: 2px; }
+.samples .chip { white-space: nowrap; flex: none; }
+.hint { font-size: 13px; color: var(--accent); flex-basis: 100%; }
+.hint:empty { display: none; }
+
+button { font: inherit; color: inherit; cursor: pointer; }
+button:focus-visible, input:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.chip { font: 500 13px var(--body); border: 1px solid var(--line); background: transparent; border-radius: 999px; padding: 3px 11px; color: var(--muted); }
+.chip:hover { color: var(--ink); border-color: var(--muted); }
+
+section { display: flex; flex-direction: column; gap: 16px; }
+.sec-head { display: flex; flex-direction: column; gap: 6px; }
+.sec-head p { color: var(--muted); font-size: 15px; }
+
+.rows { display: flex; flex-direction: column; border-top: 1px solid var(--line); }
+.row { display: grid; grid-template-columns: 112px 1fr; gap: 16px; padding: 14px 0; border-bottom: 1px solid var(--line); align-items: start; }
+.ref { display: flex; flex-direction: column; gap: 2px; }
+.ref .ch { font: 600 38px/1.1 var(--body); }
+.ref .nm { font: 400 12px var(--mono); color: var(--muted); }
+.opts { display: flex; flex-wrap: wrap; gap: 10px; min-width: 0; }
+.opt { display: flex; flex-direction: column; align-items: center; gap: 6px; width: 132px; padding: 8px 6px 7px; background: var(--panel); border: 2px solid var(--line); border-radius: 8px; }
+.opt:hover { border-color: var(--muted); }
+.opt[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
+.opt svg, .cell svg { display: block; height: 124px; fill: var(--ink); overflow: visible; }
+.opt .cap { font-size: 12px; line-height: 1.3; color: var(--muted); text-align: center; }
+.opt .cap code { font: 400 12px var(--mono); }
+.opt[aria-pressed="true"] .cap { color: var(--ink); }
+.opt .pick { font-size: 11px; font-weight: 700; letter-spacing: .04em; color: var(--accent); min-height: 16px; }
+.guide { stroke: var(--guide); stroke-width: 4; fill: none; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); gap: 10px; }
+.cell { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 8px 6px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; }
+button.cell:hover { border-color: var(--muted); }
+.cell .lab { display: flex; align-items: baseline; gap: 6px; }
+.cell .lab .ch { font: 600 18px/1.1 var(--body); }
+.cell .lab .nm { font: 400 11px var(--mono); color: var(--muted); }
+.grid.pairs { grid-template-columns: repeat(auto-fill, minmax(128px, 1fr)); }
+h3 { font: 600 14px/1.2 var(--body); color: var(--muted); margin: 8px 0 0; text-transform: uppercase; letter-spacing: .06em; }
+
+.use { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; }
+.card h3 { margin: 0; color: var(--ink); text-transform: none; letter-spacing: 0; font-size: 16px; }
+.card p, .card li { font-size: 15px; color: var(--muted); }
+.card ul { margin: 0; padding-left: 18px; }
+code { font: 400 0.92em var(--mono); background: var(--accent-soft); border-radius: 3px; padding: 1px 4px; }
+footer { max-width: 1120px; margin: 0 auto; padding: 0 20px 48px; color: var(--muted); font-size: 14px; display: flex; flex-direction: column; gap: 6px; }
+
+@media (max-width: 640px) {
+  .specimen { position: static; }
+  .row { grid-template-columns: 1fr; gap: 10px; }
+  .ref { flex-direction: row; align-items: baseline; gap: 10px; }
+  .opt { width: 116px; }
+  h1 { font-size: 28px; }
+}
+</style>
+</head>
+<body>
+<header class="intro">
+  <h1>MG Kartuli Puri</h1>
+  <p class="lede">A decorative Georgian display font, drawn after the lettering of an old bakery sign: “ქართული პური”, Georgian bread. Type something below to see it set.</p>
+  <div class="facts" id="facts"></div>
+  <div class="actions">
+    <a class="primary" href="/*FONTFILE*/" download>Download the font</a>
+    <span class="terms">Free for personal use. /*LINKS*/</span>
+  </div>
+</header>
+
+<div class="specimen">
+  <div class="specimen-in">
+    <div class="stage" id="stage" role="img" aria-label="The typed text set in MG Kartuli Puri"></div>
+    <div class="controls">
+      <label for="txt">Text <input type="text" id="txt" value="ქართული პური" autocomplete="off" spellcheck="false" lang="ka"></label>
+      <label for="size">Size <input type="range" id="size" min="50" max="320" value="150"></label>
+      <label for="track">Spacing <input type="range" id="track" min="-20" max="160" step="1" value="0"></label>
+      <label for="kern"><input type="checkbox" id="kern" checked> Kerning</label>
+      <label for="bite"><input type="checkbox" id="bite" checked> Bite before უ</label>
+      <div class="swatches" id="swatches" role="group" aria-label="Colours of the preview"></div>
+      <div class="samples" id="samples"></div>
+      <div class="hint" id="hint" role="status"></div>
+    </div>
+  </div>
+</div>
+
+<main>
+  <section>
+    <div class="sec-head">
+      <h2>Letters with more than one version</h2>
+      <p>Some letters were drawn several times. Press a version to use it in the preview above. In an application they are stylistic alternates: the code under each one is the OpenType feature that switches it on.</p>
+    </div>
+    <div class="rows" id="multi"></div>
+    <div><button class="chip" id="reset" type="button">Back to the default versions</button></div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <h2>The bite before უ</h2>
+      <p>On the sign, the spiral of უ reaches into the letter before it, and that letter is cut away around the spiral. The font does the same by itself. These are all the pairs, shown with the versions picked above. ც is not cut: its curl moves down instead. Letters that are open at the top right, such as ა and ს, take the spiral as they are.</p>
+    </div>
+    <div class="grid pairs" id="pairs"></div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <h2>Every glyph</h2>
+      <p>Press a glyph to add it to the preview text.</p>
+    </div>
+    <h3>Letters</h3>
+    <div class="grid" id="letters"></div>
+    <h3>Digits</h3>
+    <div class="grid" id="digits"></div>
+    <h3>Punctuation</h3>
+    <div class="grid" id="punct"></div>
+  </section>
+
+  <section>
+    <div class="sec-head">
+      <h2>Using the font</h2>
+    </div>
+    <div class="use">
+      <div class="card">
+        <h3>What it covers</h3>
+        <ul>
+          <li>The 33 letters of the modern Georgian alphabet. Mtavruli capitals show the same shapes.</li>
+          <li>Digits and basic punctuation.</li>
+          <li>No Latin letters: applications substitute another font for them.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>What happens by itself</h3>
+        <ul>
+          <li>Kerning: the space between every pair of letters is evened out.</li>
+          <li>The bite before უ, wherever contextual alternates (<code>calt</code>) are on, which is the default almost everywhere.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Choosing other versions</h3>
+        <p>Use your application's stylistic sets (<code>ss01</code> to <code>ss06</code>) or stylistic alternates (<code>salt</code>). In Inkscape: Text and Font, Variants, Feature settings. In CSS: <code>font-feature-settings: "ss01"</code>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <span>MG Kartuli Puri /*VERSION*/ · © 2024–2026 Giorgi Maghlakelidze · Free for personal, non-commercial use; commercial use needs the author's permission.</span>
+  <span>The letterforms follow an old bakery sign whose designer is not known to the author. /*FOOTLINKS*/</span>
+</footer>
+
+<script>
+const DATA = /*DATA*/;
+const NAMES = {"ა":"an","ბ":"ban","გ":"gan","დ":"don","ე":"en","ვ":"vin","ზ":"zen","თ":"tan","ი":"in","კ":"kan","ლ":"las","მ":"man","ნ":"nar","ო":"on","პ":"par","ჟ":"zhar","რ":"rae","ს":"san","ტ":"tar","უ":"un","ფ":"phar","ქ":"khar","ღ":"ghan","ყ":"qar","შ":"shin","ჩ":"chin","ც":"can","ძ":"jil","წ":"cil","ჭ":"char","ხ":"xan","ჯ":"jhan","ჰ":"hae"};
+const PNAMES = {period:". period",comma:", comma",colon:": colon",semicolon:"; semicolon",ellipsis:"… ellipsis",exclam:"! exclamation",question:"? question",hyphen:"- hyphen",endash:"– en dash",emdash:"— em dash",quotesingle:"' single quote",quotedbl:"“ quotes",quotedblbase:"„ low quotes",slash:"/ slash",parenleft:"( paren",parenright:") paren",bracketleft:"[ bracket",bracketright:"] bracket"};
+const SAMPLES = ["ქართული პური","საქართველო","ხაჭაპური და ღვინო","ვეფხისტყაოსანი","თუთიყუში","ჟურნალი ჟუჟუნა","კუ წუთი ჩუმი შუა","თბილისი – 1958","„პური ჩვენი არსობისა“","აბგდევზთიკლმნოპჟრსტუფქღყშჩცძწჭხჯჰ","0123456789"];
+const THEMES = [
+  { name: "Paper", bg: "", ink: "" },                       // follows the page, light or dark
+  { name: "Clay", bg: "#a8452f", ink: "#f6ecd8" },
+  { name: "Wine", bg: "#3a0f1e", ink: "#e9cf8a" },
+  { name: "Vine", bg: "#e9efd6", ink: "#2c4a36" },
+  { name: "Night", bg: "#1e2742", ink: "#f0e4c4" },
+];
+const M = DATA.metrics, TOP = 830, BOT = -100;
+const $ = id => document.getElementById(id);
+
+const letters = {}; DATA.letters.forEach(l => letters[l.char] = l);
+const punct = {}; DATA.punctuation.forEach(p => { for (const c of p.chars) punct[c] = p; });
+const BITE = DATA.bite || { right: null, glyphs: {} };
+
+const state = { picks: {}, theme: 0 };
+const pick = ch => { const l = letters[ch], i = state.picks[ch]; return (i != null && l.variants[i]) ? i : l.default; };
+const feature = v => { const m = /\.alt(\d+)$/.exec(v.glyph); return m ? "ss" + String(m[1]).padStart(2, "0") : ""; };
+
+function glyphSvg(d, w, guides) {
+  const pad = 40, vw = w + pad * 2, vh = TOP - BOT;
+  const g = guides ? `<path class="guide" d="M0 ${TOP} H${vw} M0 ${TOP - M.cap} H${vw}"/>` : "";
+  return `<svg viewBox="0 0 ${vw} ${vh}" style="aspect-ratio:${vw}/${vh}" aria-hidden="true">${g}<path transform="translate(${pad} ${TOP}) scale(1 -1)" d="${d}"/></svg>`;
+}
+
+function renderStage() {
+  const text = $("txt").value, track = +$("track").value, kern = $("kern").checked, bite = $("bite").checked;
+  const run = [];                     // glyphs of the text; null = word space
+  let missing = "";
+  for (let ch of text) {
+    const cp = ch.codePointAt(0);
+    if (cp >= 0x1C90 && cp <= 0x1CBA) ch = String.fromCodePoint(cp - 0x1C90 + 0x10D0);
+    if (ch === " " || ch === " ") { run.push(null); continue; }
+    const g = letters[ch] ? letters[ch].variants[pick(ch)] : punct[ch];
+    if (g) run.push(g); else if (!missing.includes(ch)) missing += ch;
+  }
+  let x = 0, parts = "", prev = null;
+  run.forEach((g, i) => {
+    if (!g) { x += M.space + track; prev = null; return; }
+    // as the font sets it: side bearings, pair kerning, and the bitten version before უ
+    const b = bite && run[i + 1] && run[i + 1].glyph === BITE.right ? BITE.glyphs[g.glyph] || null : null;
+    if (prev && kern) x += DATA.kern[prev + " " + g.glyph] || 0;
+    parts += `<path transform="translate(${x + g.lsb} 0)" d="${b ? b.d : g.d}"/>`;
+    x += g.lsb + g.w + g.rsb + track + (b ? b.dx : 0);
+    prev = b ? b.glyph : g.glyph;     // a bitten letter carries its spacing in its width, no kerning after it
+  });
+  const h = +$("size").value, vh = TOP - BOT, vw = Math.max(x, 1);
+  $("stage").innerHTML = `<svg viewBox="0 0 ${vw} ${vh}" height="${h}" width="${h * vw / vh}"><g transform="translate(0 ${TOP}) scale(1 -1)">${parts}</g></svg>`;
+  $("hint").textContent = missing ? `Not in the font, so left out: ${[...missing].join(" ")}` : "";
+}
+
+function renderPairs() {
+  const un = letters["უ"].variants[pick("უ")];
+  $("pairs").innerHTML = DATA.letters.filter(l => NAMES[l.char]).map(l => {
+    const g = l.variants[pick(l.char)], b = un.glyph === BITE.right ? BITE.glyphs[g.glyph] : null;
+    if (!b) return "";
+    const x2 = g.w + g.rsb + b.dx + un.lsb;
+    const pad = 40, vw = x2 + un.w + pad * 2, vh = TOP - BOT;
+    const svg = `<svg viewBox="0 0 ${vw} ${vh}" style="aspect-ratio:${vw}/${vh}" aria-hidden="true"><g transform="translate(${pad} ${TOP}) scale(1 -1)"><path d="${b.d}"/><path transform="translate(${x2} 0)" d="${un.d}"/></g></svg>`;
+    return `<button type="button" class="cell" data-add="${l.char}უ" aria-label="Add ${l.char}უ to the preview">${svg}<span class="lab"><span class="ch">${l.char}უ</span></span></button>`;
+  }).join("") || '<p>This version of უ has no spiral that reaches to the left, so nothing is cut.</p>';
+}
+
+function renderMulti() {
+  $("multi").innerHTML = DATA.letters.filter(l => l.variants.length > 1).map(l => {
+    const cur = pick(l.char);
+    const order = l.variants.map((v, i) => i).sort((a, b) => (a === l.default ? -1 : b === l.default ? 1 : a - b));
+    const opts = order.map(i => {
+      const v = l.variants[i], f = feature(v);
+      const cap = f ? `Alternate · <code>${f}</code>` : "Default";
+      return `<button type="button" class="opt" data-ch="${l.char}" data-i="${i}" aria-pressed="${i === cur}" aria-label="${l.char}: ${f ? "alternate " + f : "default version"}">
+        ${glyphSvg(v.d, v.w, true)}<span class="cap">${cap}</span><span class="pick">${i === cur ? "IN THE PREVIEW" : ""}</span></button>`;
+    }).join("");
+    const nm = NAMES[l.char] ? `${NAMES[l.char]} · U+${l.char.codePointAt(0).toString(16).toUpperCase()}` : "digit";
+    return `<div class="row"><div class="ref"><span class="ch" lang="ka">${l.char}</span><span class="nm">${nm}</span></div><div class="opts">${opts}</div></div>`;
+  }).join("");
+}
+
+function cell(add, label, name, d, w) {
+  return `<button type="button" class="cell" data-add="${add.replace(/"/g, "&quot;")}" aria-label="Add ${name} to the preview">${glyphSvg(d, w, false)}<span class="lab"><span class="ch">${label}</span><span class="nm">${name}</span></span></button>`;
+}
+
+function renderGrids() {
+  const v = l => l.variants[pick(l.char)];
+  $("letters").innerHTML = DATA.letters.filter(l => NAMES[l.char]).map(l => cell(l.char, l.char, NAMES[l.char], v(l).d, v(l).w)).join("");
+  $("digits").innerHTML = DATA.letters.filter(l => !NAMES[l.char]).map(l => cell(l.char, l.char, "digit", v(l).d, v(l).w)).join("");
+  $("punct").innerHTML = DATA.punctuation.map(p => { const n = PNAMES[p.name] || p.name; return cell(p.chars[0], n.split(" ")[0], n.split(" ").slice(1).join(" "), p.d, p.w); }).join("");
+}
+
+function renderTheme() {
+  const t = THEMES[state.theme], root = document.documentElement.style;
+  if (t.bg) { root.setProperty("--stage-bg", t.bg); root.setProperty("--stage-ink", t.ink); }
+  else { root.removeProperty("--stage-bg"); root.removeProperty("--stage-ink"); }
+  $("swatches").innerHTML = THEMES.map((th, i) => `<button type="button" class="swatch" data-theme="${i}" aria-pressed="${i === state.theme}" aria-label="${th.name} colours" title="${th.name}" style="background:${th.bg || "var(--panel)"};--dot:${th.ink || "var(--ink)"}"></button>`).join("");
+}
+
+function renderAll() { renderStage(); renderMulti(); renderGrids(); renderPairs(); }
+
+document.addEventListener("click", e => {
+  const o = e.target.closest("[data-ch][data-i]");
+  if (o) { state.picks[o.dataset.ch] = +o.dataset.i; renderAll(); return; }
+  const a = e.target.closest("[data-add]");
+  if (a) { $("txt").value += a.dataset.add; renderStage(); return; }
+  const s = e.target.closest("[data-sample]");
+  if (s) { $("txt").value = s.dataset.sample; renderStage(); return; }
+  const t = e.target.closest("[data-theme]");
+  if (t) { state.theme = +t.dataset.theme; renderTheme(); }
+});
+["txt", "size", "track"].forEach(id => $(id).addEventListener("input", renderStage));
+["kern", "bite"].forEach(id => $(id).addEventListener("change", renderStage));
+$("reset").addEventListener("click", () => { state.picks = {}; renderAll(); });
+
+$("samples").innerHTML = SAMPLES.map(s => `<button type="button" class="chip" lang="ka" data-sample="${s.replace(/"/g, "&quot;")}">${s.length > 16 ? s.slice(0, 11) + "…" : s}</button>`).join("");
+const geo = DATA.letters.filter(l => NAMES[l.char]);
+const alts = DATA.letters.reduce((n, l) => n + l.variants.length - 1, 0);
+$("facts").innerHTML = `<span><b>${geo.length}</b> letters</span><span><b>${alts}</b> alternate versions</span><span><b>10</b> digits</span><span><b>${DATA.punctuation.length}</b> punctuation marks</span><span><b>${Object.keys(DATA.kern).length.toLocaleString("en")}</b> kerning pairs</span><span><b>${Object.keys(BITE.glyphs).length}</b> letters with a bite</span>`;
+renderTheme();
+renderAll();
+</script>
+</body>
+</html>

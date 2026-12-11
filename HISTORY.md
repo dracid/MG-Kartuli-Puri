@@ -275,6 +275,17 @@ publish." Decisions, all his:
 Added for the release: a specimen sheet (`posters/00_specimen.svg`), a README for visitors,
 `requirements.txt`. The font is otherwise the same as 0.200.
 
+**A page to explore the font.** Giorgi asked for "an active HTML file, with the previews available,
+just the same as your interactive glyph viewer ... for people to be able to explore". `docs/index.html`
+is the review page turned around for visitors: type a text, change size, spacing and colours, switch
+kerning and the bite on and off, press a drawn version of a letter to use it (with the OpenType
+feature that selects it in an application), see all pairs with a bite and every glyph, download the
+font. It is one self-contained file and loads nothing from the web. `docs/` is the folder GitHub
+Pages serves.
+
+**README.** By his direction it opens with the photo of the sign, the redrawn sign below it, then
+the specimen sheet and the other artwork.
+
 ![specimen](history/15_specimen.png)
 
 ---

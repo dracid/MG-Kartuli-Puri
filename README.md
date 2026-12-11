@@ -3,7 +3,22 @@
 A decorative Georgian display font, drawn after the lettering of an old bakery sign:
 "ქართული პური", Georgian bread.
 
-![specimen](posters/00_specimen.png)
+The sign that started it:
+
+![photograph of the old bakery sign](history/00_sign_inspiration.png)
+
+The same sign redrawn as vector art, with the lettering set in the font:
+
+![the sign redrawn](posters/01_sign_recreated.png)
+
+## Specimen
+
+![specimen sheet](posters/00_specimen.png)
+
+## Try it
+
+`docs/index.html` is a page where you can type your own text, switch between the drawn versions of
+each letter and look at every glyph. It needs nothing but a browser.
 
 ## What is in the font
 
@@ -23,14 +38,14 @@ to `~/.local/share/fonts/` and run `fc-cache -f`).
 
 ## Made with it
 
-The sign redrawn, two wine labels and a page for Rustaveli. They are in `posters/` as SVG, with the
-lettering as outlines, so they open without the font installed.
+Two wine labels and a page for Rustaveli, besides the sign above. All of them are in `posters/` as
+SVG, with the lettering as outlines, so they open without the font installed.
 
-![the sign redrawn](posters/01_sign_recreated.png)
+![საფერავი: a red wine label](posters/02_wine_label.png)
 
-| | | |
-|:-:|:-:|:-:|
-| ![საფერავი](posters/02_wine_label.png) | ![ვისმინო](posters/04_vismino_label.png) | ![ვეფხისტყაოსანი](posters/03_rustaveli.png) |
+![ვისმინო: a white wine label](posters/04_vismino_label.png)
+
+![ვეფხისტყაოსანი: a page for Rustaveli](posters/03_rustaveli.png)
 
 ## License
 
@@ -54,6 +69,7 @@ the project, with pictures of every step, is in [HISTORY.md](HISTORY.md).
     .venv/bin/python make_review.py    # -> dist/review/index.html (variant review page)
     .venv/bin/python make_proof.py     # -> dist/proof.png, dist/spacing_compare.png (shaped with HarfBuzz)
     .venv/bin/python make_posters.py   # -> posters/*.svg and .png (artwork set in the font)
+    .venv/bin/python make_explorer.py  # -> docs/index.html (the public page to try the font)
 
 Set up once with `python3 -m venv .venv && .venv/bin/pip install -r requirements.txt`.
 
@@ -88,7 +104,10 @@ Set up once with `python3 -m venv .venv && .venv/bin/pip install -r requirements
 - Grid – everything in `build_font.py` is measured on a 1000-unit em, but the font file is written
   on a grid `FINE` = 4 times finer (4000 units per em), so that rounding to whole units does not bend
   the small curls. `make_proof.py` and `make_posters.py` read the file's grid from the font.
-- `make_posters.py` – four pieces of vector artwork set in the font: the sign redrawn, a red and a
-  white wine label and a Rustaveli page. The lettering is written as outlines, so the SVGs need no font installed, and
+- `make_explorer.py` and `explorer_template.html` – the public page in `docs/`. It draws the text
+  itself from the outlines, kerning and bite data in `dist/review_data.json`, the same way as the
+  review page (`make_review.py`, used while choosing the letter versions).
+- `make_posters.py` – a specimen sheet and four pieces of vector artwork set in the font: the sign
+  redrawn, a red and a white wine label and a Rustaveli page. The lettering is written as outlines, so the SVGs need no font installed, and
   every part is a named group for editing in Inkscape. The ornaments (sun, wheat ear, garland, boss)
   are functions at the top and are shared by all of them.
