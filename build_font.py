@@ -34,10 +34,12 @@ DIST = ROOT / "dist"
 
 FAMILY, STYLE, VERSION = "MG Kartuli Puri", "Regular", "1.000"
 AUTHOR = "Giorgi Maghlakelidze"
-COPYRIGHT = f"Copyright 2024-2026 {AUTHOR}. All rights reserved."
+COPYRIGHT = f"Copyright 2024-2026 {AUTHOR}."
 DESCRIPTION = "Decorative Georgian display font based on the lettering of an old bakery sign, \"Kartuli Puri\" (Georgian bread)."
-LICENSE = ("Free for personal, non-commercial use. Commercial use, distribution of modified versions and "
-           "selling need written permission from the author. See LICENSE.md.")
+LICENSE = ("Licensed under Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International "
+           "(CC BY-NC-ND 4.0): free for personal and educational, non-commercial use. "
+           "Commercial use needs the author's permission. See LICENSE.md.")
+LICENSE_URL = "https://creativecommons.org/licenses/by-nc-nd/4.0/"
 URL = ""            # the project's page; written into the font when set
 UPM = 1000          # the design grid: every measure in this file is in these units
 FINE = 4            # the font file is written on a grid this many times finer (4000 units per em):
@@ -730,7 +732,8 @@ def build():
         "designer": AUTHOR,
         "description": DESCRIPTION,
         "licenseDescription": LICENSE,
-        **({"vendorURL": URL, "licenseInfoURL": URL} if URL else {}),
+        "licenseInfoURL": LICENSE_URL,
+        **({"vendorURL": URL} if URL else {}),
     })
     fb.setupOS2(sTypoAscender=ASCENT * FINE, sTypoDescender=DESCENT * FINE, sTypoLineGap=0,
                 usWinAscent=ASCENT * FINE, usWinDescent=-DESCENT * FINE, sxHeight=cap * FINE, sCapHeight=cap * FINE,

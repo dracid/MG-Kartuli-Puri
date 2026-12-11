@@ -265,9 +265,12 @@ publish." Decisions, all his:
 
 - **Where:** a public GitHub repository with everything in it: the font, the drawing, the scripts,
   the artwork and this journal.
-- **License:** free for personal use only; commercial use, changed versions and selling need his
-  permission (`LICENSE.md`). The font carries the copyright, author and license lines in its name
-  table.
+- **License:** first a personal-use license written for the project; after talking it through,
+  Giorgi chose the standard **CC BY-NC-ND 4.0** instead ("free for personal and educational use, but
+  allow people who ask permission to use for commercial purposes"). `LICENSE.md` names that license
+  and adds three permissions of his own: what people make with the font is theirs and needs no
+  credit; educational use is welcome even where fees are charged; commercial licenses are granted
+  on request. The font carries the copyright, author and license lines in its name table.
 - **The sign photo** is included although it is not his, with a notice that it will be credited or
   removed if its author asks.
 - **Credit:** his full name.

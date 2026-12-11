@@ -49,8 +49,10 @@ SVG, with the lettering as outlines, so they open without the font installed.
 
 ## License
 
-Free for personal, non-commercial use. Commercial use, distributing changed versions and selling
-need the author's permission. The full terms are in [LICENSE.md](LICENSE.md).
+[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/): free for personal and
+educational use. You may share the font unchanged, with credit. What you make with it is yours and
+needs no credit line. For commercial use, ask: the author grants commercial licenses on request.
+The details are in [LICENSE.md](LICENSE.md).
 
 © 2024–2026 Giorgi Maghlakelidze
 

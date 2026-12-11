@@ -16,7 +16,7 @@ for letter in data["letters"]:                      # the working notes of the r
     for v in letter["variants"]:
         del v["note"], v["origin"]
 
-links = f'<a href="{URL}/blob/main/LICENSE.md">License</a> · <a href="{URL}">Source and history on GitHub</a>' if URL else "The terms are in LICENSE.md."
+links = f'<a href="{URL}/blob/main/LICENSE.md">License details</a> · <a href="{URL}">Source and history on GitHub</a>' if URL else "The details are in LICENSE.md."
 foot = f'<a href="{URL}">How the font was made</a>.' if URL else ""
 html = (ROOT / "explorer_template.html").read_text(encoding="utf8")
 for mark, value in (("/*DATA*/", json.dumps(data, ensure_ascii=False, separators=(",", ":"))), ("/*FONTFILE*/", font.name),
