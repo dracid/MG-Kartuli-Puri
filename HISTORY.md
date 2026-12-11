@@ -271,6 +271,8 @@ publish." Decisions, all his:
   and adds three permissions of his own: what people make with the font is theirs and needs no
   credit; educational use is welcome even where fees are charged; commercial licenses are granted
   on request. The font carries the copyright, author and license lines in its name table.
+  The build scripts and page templates are under the MIT License instead (`LICENSE-MIT.txt`), since
+  Creative Commons advises against its licenses for code.
 - **The sign photo** is included although it is not his, with a notice that it will be credited or
   removed if its author asks.
 - **Credit:** his full name.

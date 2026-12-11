@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Giorgi Maghlakelidze. See LICENSE-MIT.txt.
 """Fill review_template.html with dist/review_data.json -> dist/review/index.html (run after build_font.py)."""
 import datetime
 import pathlib

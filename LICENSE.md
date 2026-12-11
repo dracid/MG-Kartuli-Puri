@@ -2,10 +2,17 @@
 
 MG Kartuli Puri © 2024–2026 Giorgi Maghlakelidze
 
-The font "MG Kartuli Puri" and everything else in this repository (the drawing, the artwork, the
-build scripts and the documentation) are licensed under the
+The font "MG Kartuli Puri", the drawing it is built from, the artwork and the documentation in this
+repository are licensed under the
 **Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License**
-(CC BY-NC-ND 4.0). The one exception is the photograph of the bakery sign, described at the end.
+(CC BY-NC-ND 4.0).
+
+Two things are not under that license:
+
+- **The build scripts and page templates** are under the MIT License, so the code can be reused
+  freely: see [LICENSE-MIT.txt](LICENSE-MIT.txt). That covers the code only. A font built with it
+  from this drawing, and the glyph outlines inside the generated pages, stay under CC BY-NC-ND 4.0.
+- **The photograph of the bakery sign**, described at the end.
 
 The full license text is at <https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode>.
 

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Giorgi Maghlakelidze. See LICENSE-MIT.txt.
 """Render proofs of the font, shaped with HarfBuzz so kerning is applied.
 
     .venv/bin/python make_proof.py            -> dist/proof.png, dist/spacing_compare.png

@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Giorgi Maghlakelidze. See LICENSE-MIT.txt.
 """Fill explorer_template.html with dist/review_data.json -> docs/index.html, the public page where
 visitors type their own text and look at every glyph (run after build_font.py).
 

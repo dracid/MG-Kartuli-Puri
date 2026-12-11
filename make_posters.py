@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Giorgi Maghlakelidze. See LICENSE-MIT.txt.
 """Vector artwork set in MG Kartuli Puri.
 
     .venv/bin/python make_posters.py      -> posters/*.svg (+ .png previews)

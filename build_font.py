@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Giorgi Maghlakelidze. See LICENSE-MIT.txt.
 """Build the MG Kartuli Puri font from the Inkscape drawing.
 
     .venv/bin/python build_font.py

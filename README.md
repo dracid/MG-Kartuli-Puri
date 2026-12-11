@@ -54,6 +54,8 @@ educational use. You may share the font unchanged, with credit. What you make wi
 needs no credit line. For commercial use, ask: the author grants commercial licenses on request.
 The details are in [LICENSE.md](LICENSE.md).
 
+The build scripts are under the [MIT License](LICENSE-MIT.txt), so the code can be reused freely.
+
 © 2024–2026 Giorgi Maghlakelidze
 
 The photograph of the sign in this repository is not the author's and is not covered by the
