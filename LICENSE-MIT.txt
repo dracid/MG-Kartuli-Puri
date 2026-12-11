@@ -2,7 +2,7 @@ MIT License
 
 Copyright (c) 2026 Giorgi Maghlakelidze
 
-This license applies to the build scripts and page templates of this repository:
+This license applies to the build scripts and page templates in the code/ folder of this repository:
 build_font.py, spacing.py, make_proof.py, make_review.py, make_explorer.py, make_posters.py,
 review_template.html and explorer_template.html. The font, the drawing, the artwork and the
 documentation are licensed separately; see LICENSE.md.

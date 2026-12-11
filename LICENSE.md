@@ -9,7 +9,7 @@ repository are licensed under the
 
 Two things are not under that license:
 
-- **The build scripts and page templates** are under the MIT License, so the code can be reused
+- **The build scripts and page templates** in `code/` are under the MIT License, so the code can be reused
   freely: see [LICENSE-MIT.txt](LICENSE-MIT.txt). That covers the code only. A font built with it
   from this drawing, and the glyph outlines inside the generated pages, stay under CC BY-NC-ND 4.0.
 - **The photograph of the bakery sign**, described at the end.
@@ -46,7 +46,7 @@ signage, advertising, products for sale, and work done for a paying client.
 
 ## The photograph of the sign
 
-The photograph of the sign (`inspiration_ქართული პური.png`, its copy in `history/`, and the copies
+The photograph of the sign (`code/inspiration_ქართული პური.png`, its copy in `code/history/`, and the copies
 embedded in the Inkscape drawing) was not taken by the author of the font and is not covered by this
 license. Its author is not known. If it is yours and you would like it credited or removed, please
 open an issue at <https://github.com/dracid/MG-Kartuli-Puri/issues> and it will be done.

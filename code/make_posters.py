@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Giorgi Maghlakelidze. See LICENSE-MIT.txt.
+# Copyright (c) 2026 Giorgi Maghlakelidze. See ../LICENSE-MIT.txt.
 """Vector artwork set in MG Kartuli Puri.
 
-    .venv/bin/python make_posters.py      -> posters/*.svg (+ .png previews)
+    .venv/bin/python make_posters.py      -> ../posters/*.svg (+ .png previews)
 
-All lettering is shaped with HarfBuzz from dist/MGKartuliPuri-Regular.ttf (kerning and the bite before უ
+All lettering is shaped with HarfBuzz from ../fonts/MGKartuliPuri-Regular.ttf (kerning and the bite before უ
 included) and written as outlines, so the SVGs open anywhere without the font installed.
 Every part of a drawing is a named group, so it can be found and edited in Inkscape.
 """
@@ -18,8 +18,8 @@ from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 
 ROOT = pathlib.Path(__file__).parent
-FONT = ROOT / "dist" / "MGKartuliPuri-Regular.ttf"
-OUT = ROOT / "posters"
+FONT = ROOT.parent / "fonts" / "MGKartuliPuri-Regular.ttf"
+OUT = ROOT.parent / "posters"
 CAP = 702       # letter height of the font in design units (1000 per em)
 
 
@@ -174,7 +174,7 @@ def save(name, w, h, body, title, px=2200):
     doc = svg(w, h, body, title)
     (OUT / f"{name}.svg").write_text(doc, encoding="utf8")
     cairosvg.svg2png(bytestring=doc.encode(), write_to=str(OUT / f"{name}.png"), output_width=px)
-    print(OUT / f"{name}.svg")
+    print(f"posters/{name}.svg")
 
 
 # ---------------------------------------------------------------- 1. the sign

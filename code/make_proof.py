@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Giorgi Maghlakelidze. See LICENSE-MIT.txt.
+# Copyright (c) 2026 Giorgi Maghlakelidze. See ../LICENSE-MIT.txt.
 """Render proofs of the font, shaped with HarfBuzz so kerning is applied.
 
     .venv/bin/python make_proof.py            -> dist/proof.png, dist/spacing_compare.png
@@ -12,7 +12,7 @@ from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 
 ROOT = pathlib.Path(__file__).parent
-FONT = ROOT / "dist" / "MGKartuliPuri-Regular.ttf"
+FONT = ROOT.parent / "fonts" / "MGKartuliPuri-Regular.ttf"
 BOX_GAP = 68        # letter gap used for the "box" (no optical spacing) comparison
 
 
@@ -63,7 +63,7 @@ def sheet(rows, out, width=2400, pitch=1000):
         body.append(f'<g fill="{colour}" transform="translate(60 {i * pitch + 850}) scale(1 -1)">{paths}</g>')
     svg = f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {wmax + 120} {len(rows) * pitch + 60}">{"".join(body)}</svg>'
     cairosvg.svg2png(bytestring=svg.encode(), write_to=str(out), output_width=width, background_color="white")
-    print(out)
+    print(out.relative_to(ROOT))
 
 
 if __name__ == "__main__":

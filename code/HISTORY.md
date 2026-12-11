@@ -3,7 +3,12 @@
 The font was called "MG Puri" until round 9.
 
 What was done, how, why, and how it looked. Newest entries are at the bottom.
-Pictures are in `history/`. Rebuild instructions and file descriptions are in `README.md`.
+Pictures are in `history/`. How the font is built, and what each file is, is in [README.md](README.md)
+in this folder.
+
+File paths in the entries are as they were at the time. Since round 11 the scripts, the drawing and
+this journal are in `code/`, the font is in `fonts/`, and `dist/` (now `code/dist/`) holds only
+working output.
 
 Giorgi Maghlakelidze drew the letters. The font was built from his drawing in December 2026 together
 with Claude, an AI assistant, which wrote the scripts and kept this journal: "I" below is Claude, and
@@ -298,6 +303,24 @@ the specimen sheet and the other artwork.
 **Online.** Pushed to GitHub on 11 December 2026. Giorgi switched on GitHub Pages for the `docs/`
 folder, and the explorer page is live at <https://dracid.github.io/MG-Kartuli-Puri/>: checked there
 that it sets text, lists the alternates and serves the font for download.
+
+## 11. A tidier repository (11 Dec)
+
+Giorgi: "please move all the EXTRA stuff to a /code/ directory, with all the detailed explanations.
+README should have very basic information. Very detailed explanation should be elsewhere."
+
+- The top of the repository now has only what a visitor needs: `README.md`, the two license files,
+  `fonts/` (the font; it was in `dist/`), `posters/` and `docs/` (the explorer page).
+- Everything else moved to `code/`: the drawing, the photo of the sign, the scripts and templates,
+  `glyph_sources.json`, `selection.json`, `requirements.txt`, the working output (`code/dist/`),
+  this journal and its pictures.
+- The scripts are run inside `code/` and write the font to `../fonts/`, the explorer to `../docs/`
+  and the artwork to `../posters/`.
+- `README.md` is cut down to the pictures, the explorer link, the download, the license in three
+  lines and a pointer to `code/`. The long explanation is now `code/README.md`: what the font
+  contains, how to use the features in applications, and the way from drawing to font step by step.
+- `fonts/` instead of `dist/` for the font was my choice of name, so that the folder says what is
+  in it.
 
 ## Open points
 

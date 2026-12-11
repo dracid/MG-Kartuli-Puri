@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Giorgi Maghlakelidze. See LICENSE-MIT.txt.
+# Copyright (c) 2026 Giorgi Maghlakelidze. See ../LICENSE-MIT.txt.
 """Optical spacing for MG Kartuli Puri.
 
 Every glyph is reduced to two profiles: how far its ink is from the left and from the

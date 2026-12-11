@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# Copyright (c) 2026 Giorgi Maghlakelidze. See LICENSE-MIT.txt.
+# Copyright (c) 2026 Giorgi Maghlakelidze. See ../LICENSE-MIT.txt.
 """Build the MG Kartuli Puri font from the Inkscape drawing.
 
-    .venv/bin/python build_font.py
+    .venv/bin/python build_font.py      (run in this folder, code/)
 
 Inputs
   puri_v5*.svg        the drawing (never modified)
@@ -11,9 +11,9 @@ Inputs
   selection.json      optional {"<char>": <variant index>} overrides of the default variant,
                       and "no_bite": ["<char>", ...] for letters that stay whole before უ
 
-Outputs (dist/)
-  MGKartuliPuri-Regular.ttf  the font; non-default variants are kept as OpenType alternates
-  review_data.json    outlines of every variant, used by the review page
+Outputs
+  ../fonts/MGKartuliPuri-Regular.ttf  the font; non-default variants are kept as OpenType alternates
+  dist/review_data.json               outlines of every variant, used by the review and explorer pages
 """
 import json
 import pathlib
@@ -32,7 +32,8 @@ import spacing
 
 ROOT = pathlib.Path(__file__).parent
 SRC = next(ROOT.glob("puri_v5*.svg"))
-DIST = ROOT / "dist"
+DIST = ROOT / "dist"                # working output: data for the pages, proofs
+FONTS = ROOT.parent / "fonts"       # the finished font, at the top of the repository
 
 FAMILY, STYLE, VERSION = "MG Kartuli Puri", "Regular", "1.000"
 AUTHOR = "Giorgi Maghlakelidze"
@@ -762,7 +763,8 @@ def build():
     addOpenTypeFeaturesFromString(fb.font, "\n".join(fea))
 
     DIST.mkdir(exist_ok=True)
-    out = DIST / f"{FAMILY.replace(' ', '')}-{STYLE}.ttf"
+    FONTS.mkdir(exist_ok=True)
+    out = FONTS / f"{FAMILY.replace(' ', '')}-{STYLE}.ttf"
     fb.save(out)
 
     # 6. data for the review page
