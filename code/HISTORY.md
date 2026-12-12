@@ -332,6 +332,15 @@ under it), and the page names it in its Open Graph tags together with a title an
 
 ![preview picture](history/16_link_preview.png)
 
+## 13. The front page in Georgian (11 Dec)
+
+Giorgi: "Please make a Readme_en.md (our current readme), then translate main Readme.md page to
+Georgian, let me check, and then push."
+
+`README.md` is now in Georgian and `README_en.md` holds the English text; each links to the other
+at the top. The detailed write-up in `code/`, the license and the explorer page stay in English,
+and the Georgian page says so where it links to them.
+
 ## Open points
 
 - Tried by Giorgi in a design application on 11 Dec ("looks beautiful"). Before that everything was

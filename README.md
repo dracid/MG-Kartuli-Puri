@@ -1,52 +1,54 @@
 # MG Kartuli Puri
 
-A decorative Georgian display font, drawn after the lettering of an old bakery sign:
-"ქართული პური", Georgian bread.
+[English](README_en.md)
 
-The sign that started it:
+დეკორატიული ქართული შრიფტი, დახატული ძველი საცხობის აბრის წარწერის მიხედვით: „ქართული პური“.
 
-![photograph of the old bakery sign](code/history/00_sign_inspiration.png)
+აბრა, რომლითაც ყველაფერი დაიწყო:
 
-The same sign redrawn as vector art, with the lettering set in the font:
+![ძველი საცხობის აბრის ფოტო](code/history/00_sign_inspiration.png)
 
-![the sign redrawn](posters/01_sign_recreated.png)
+იგივე აბრა, ვექტორულ გრაფიკად ხელახლა დახატული; წარწერა ამ შრიფტითაა აკრეფილი:
 
-## Specimen
+![ხელახლა დახატული აბრა](posters/01_sign_recreated.png)
 
-![specimen sheet](posters/00_specimen.png)
+## ნიმუში
 
-## Try it
+![შრიფტის ნიმუში](posters/00_specimen.png)
 
-**[Open the font explorer](https://dracid.github.io/MG-Kartuli-Puri/)** to type your own text and
-look at every letter.
+## სცადეთ
 
-## Download
+**[გახსენით შრიფტის ინტერაქტიული გვერდი](https://dracid.github.io/MG-Kartuli-Puri/)**, აკრიფეთ
+საკუთარი ტექსტი და დაათვალიერეთ ყველა ასო. გვერდი ინგლისურ ენაზეა.
+
+## ჩამოტვირთვა
 
 **[MGKartuliPuri-Regular.ttf](https://github.com/dracid/MG-Kartuli-Puri/raw/main/fonts/MGKartuliPuri-Regular.ttf)**
 
-Install it the usual way for your system. The font has the Georgian alphabet, digits and basic
-punctuation, and no Latin letters.
+დააინსტალირეთ ისე, როგორც თქვენს სისტემაში შრიფტები ჩვეულებრივ ინსტალირდება. შრიფტში არის
+ქართული ანბანი, ციფრები და ძირითადი სასვენი ნიშნები; ლათინური ასოები არ არის.
 
-## Made with it
+## ამ შრიფტით შესრულებული ნამუშევრები
 
-![საფერავი: a red wine label](posters/02_wine_label.png)
+![საფერავი: წითელი ღვინის ეტიკეტი](posters/02_wine_label.png)
 
-![ვისმინო: a white wine label](posters/04_vismino_label.png)
+![ვისმინო: თეთრი ღვინის ეტიკეტი](posters/04_vismino_label.png)
 
-![ვეფხისტყაოსანი: a page for Rustaveli](posters/03_rustaveli.png)
+![ვეფხისტყაოსანი: რუსთაველისადმი მიძღვნილი გვერდი](posters/03_rustaveli.png)
 
-## License
+## ლიცენზია
 
-Free for personal and educational use
-([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)). For commercial use, ask the
-author. The details are in [LICENSE.md](LICENSE.md).
+უფასოა პირადი და საგანმანათლებლო გამოყენებისთვის
+([CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/deed.ka)). კომერციული
+გამოყენებისთვის მიმართეთ ავტორს. დაწვრილებით იხილეთ [LICENSE.md](LICENSE.md) (ინგლისურად).
 
-© 2024–2026 Giorgi Maghlakelidze
+© 2024–2026 გიორგი მაღლაკელიძე
 
-The photograph of the sign is not the author's and is not covered by the license; its author is not
-known. If it is yours and you would like it credited or removed, please open an issue.
+აბრის ფოტო ავტორს არ ეკუთვნის და ლიცენზია მასზე არ ვრცელდება; ფოტოს ავტორი უცნობია. თუ ფოტო
+თქვენია და გსურთ, რომ თქვენი სახელი მიეთითოს ან ფოტო წაიშალოს, გთხოვთ, გახსნათ issue ამ
+რეპოზიტორიში.
 
-## More
+## დამატებით
 
-How the font was made, how to rebuild it, and the history of the project are in
-[`code/`](code/README.md).
+როგორ შეიქმნა შრიფტი, როგორ ავაწყოთ ის თავიდან და პროექტის ისტორია იხილეთ საქაღალდეში
+[`code/`](code/README.md) (ინგლისურად).
